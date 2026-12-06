@@ -1,0 +1,10 @@
+
+.env
+
+/notes
+notes.db
+
+firebase_private_key.json
+
+.venv/
+__pycache__/
